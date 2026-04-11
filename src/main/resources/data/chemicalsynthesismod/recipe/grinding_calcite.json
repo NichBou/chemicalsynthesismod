@@ -2,7 +2,7 @@
   "type": "chemicalsynthesismod:grinding",
   "ingredient": "minecraft:calcite",
   "result": {
-    "id": "minecraft:apple",
+    "id": "chemicalsynthesismod:calcium_carbonate_powder",
     "count": 1
   }
 }
