@@ -1,0 +1,8 @@
+{
+  "type": "chemicalsynthesismod:grinding",
+  "ingredient": "minecraft:calcite",
+  "result": {
+    "id": "minecraft:apple",
+    "count": 1
+  }
+}
