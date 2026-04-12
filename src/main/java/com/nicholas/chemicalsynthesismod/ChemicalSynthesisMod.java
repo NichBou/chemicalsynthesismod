@@ -12,6 +12,7 @@ public class ChemicalSynthesisMod {
 
     public ChemicalSynthesisMod(IEventBus modEventBus) {
         ModBlocks.BLOCKS.register(modEventBus);
+        ModBlocks.BLOCK_ENTITIES.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
         ModItems.CREATIVE_MODE_TABS.register(modEventBus);
         ModRecipes.RECIPE_TYPES.register(modEventBus);

@@ -1,5 +1,6 @@
 {
   "itemGroup.chemicalsynthesismod.chemical_synthesis": "Chemical Synthesis",
   "item.chemicalsynthesismod.calcium_carbonate_powder": "Calcium Carbonate Powder",
-  "item.chemicalsynthesismod.mortar_and_pestle": "Mortar and Pestle"
+  "item.chemicalsynthesismod.mortar_and_pestle": "Mortar and Pestle",
+  "block.chemicalsynthesismod.small_still": "Small Still"
 }
