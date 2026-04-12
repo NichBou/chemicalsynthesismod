@@ -18,5 +18,6 @@ public class ChemicalSynthesisMod {
         ModRecipes.RECIPE_TYPES.register(modEventBus);
         ModRecipes.RECIPE_SERIALIZERS.register(modEventBus);
         ModRecipes.RECIPE_BOOK_CATEGORIES.register(modEventBus);
+        ModMenuTypes.MENU_TYPES.register(modEventBus);
     }
 }

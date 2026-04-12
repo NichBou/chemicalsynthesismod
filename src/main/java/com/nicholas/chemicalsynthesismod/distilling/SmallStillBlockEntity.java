@@ -25,6 +25,6 @@ public class SmallStillBlockEntity extends AbstractFurnaceBlockEntity {
 
     @Override
     protected @NonNull AbstractContainerMenu createMenu(int id, @NonNull Inventory player) {
-        return new FurnaceMenu(id, player, this, this.dataAccess);
+        return new DistillationMenu(id, player, this, this.dataAccess);
     }
 }
