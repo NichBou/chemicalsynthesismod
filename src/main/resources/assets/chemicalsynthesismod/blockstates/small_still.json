@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "chemicalsynthesismod:block/small_still", "y": 180  },
+    "facing=south": { "model": "chemicalsynthesismod:block/small_still" },
+    "facing=east":  { "model": "chemicalsynthesismod:block/small_still", "y": 270 },
+    "facing=west":  { "model": "chemicalsynthesismod:block/small_still", "y": 90 }
+  }
+}

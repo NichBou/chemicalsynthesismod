@@ -1,0 +1,96 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "chemicalsynthesismod:block/glass",
+		"1": "chemicalsynthesismod:block/flask",
+		"2": "chemicalsynthesismod:block/heater",
+		"particle": "chemicalsynthesismod:block/glass"
+	},
+	"elements": [
+		{
+			"name": "base flask",
+			"from": [2, 1, 5],
+			"to": [7, 6, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 1, 5]},
+			"faces": {
+				"north": {"uv": [0.25, 0.25, 0.75, 0.75], "texture": "#1"},
+				"east": {"uv": [1.25, 0.25, 1.75, 0.75], "texture": "#1"},
+				"south": {"uv": [2.25, 0.25, 2.75, 0.75], "texture": "#1"},
+				"west": {"uv": [3.25, 0.25, 3.75, 0.75], "texture": "#1"},
+				"up": {"uv": [4.25, 0.25, 4.75, 0.75], "texture": "#1"},
+				"down": {"uv": [5.25, 0.25, 5.75, 0.75], "texture": "#1"}
+			}
+		},
+		{
+			"name": "heater",
+			"from": [2, 0, 5],
+			"to": [7, 1, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0, 5]},
+			"faces": {
+				"north": {"uv": [0.25, 0.25, 0.75, 0.75], "texture": "#2"},
+				"east": {"uv": [1.25, 0.25, 1.75, 0.75], "texture": "#2"},
+				"south": {"uv": [2.25, 0.25, 2.75, 0.75], "texture": "#2"},
+				"west": {"uv": [3.25, 0.25, 3.75, 0.75], "texture": "#2"},
+				"up": {"uv": [4.25, 0.25, 4.75, 0.75], "texture": "#2"},
+				"down": {"uv": [5.25, 0.25, 5.75, 0.75], "texture": "#2"}
+			}
+		},
+		{
+			"name": "receiving_flask",
+			"from": [12, 0, 6],
+			"to": [15, 4, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 0, 6]},
+			"faces": {
+				"north": {"uv": [6.25, 0.25, 6.75, 0.75], "texture": "#1"},
+				"east": {"uv": [7.25, 0.25, 7.75, 0.75], "texture": "#1"},
+				"south": {"uv": [8.25, 0.25, 8.75, 0.75], "texture": "#1"},
+				"west": {"uv": [9.25, 0.25, 9.75, 0.75], "texture": "#1"},
+				"up": {"uv": [10.25, 0.25, 10.75, 0.75], "texture": "#1"},
+				"down": {"uv": [11.25, 0.25, 11.75, 0.75], "texture": "#1"}
+			}
+		},
+		{
+			"name": "head",
+			"from": [4, 6, 7],
+			"to": [5, 11, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 6, 7]},
+			"faces": {
+				"north": {"uv": [0.25, 0.25, 0.75, 0.75], "texture": "#0"},
+				"east": {"uv": [1.25, 0.25, 1.75, 0.75], "texture": "#0"},
+				"south": {"uv": [2.25, 0.25, 2.75, 0.75], "texture": "#0"},
+				"west": {"uv": [3.25, 0.25, 3.75, 0.75], "texture": "#0"},
+				"up": {"uv": [4.25, 0.25, 4.75, 0.75], "texture": "#0"},
+				"down": {"uv": [5.25, 0.25, 5.75, 0.75], "texture": "#0"}
+			}
+		},
+		{
+			"name": "receiver",
+			"from": [13, 4, 7],
+			"to": [14, 8, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, 4, 7]},
+			"faces": {
+				"north": {"uv": [12.25, 0.25, 12.75, 0.75], "texture": "#0"},
+				"east": {"uv": [13.25, 0.25, 13.75, 0.75], "texture": "#0"},
+				"south": {"uv": [14.25, 0.25, 14.75, 0.75], "texture": "#0"},
+				"west": {"uv": [15.25, 0.25, 15.75, 0.75], "texture": "#0"},
+				"up": {"uv": [0.25, 1.25, 0.75, 1.75], "texture": "#0"},
+				"down": {"uv": [1.25, 1.25, 1.75, 1.75], "texture": "#0"}
+			}
+		},
+		{
+			"name": "condenser",
+			"from": [13.6, 6.3, 7],
+			"to": [14.6, 16.3, 8],
+			"rotation": {"x": 0, "y": 0, "z": 72.5, "origin": [13.6, 6.3, 7]},
+			"faces": {
+				"north": {"uv": [6.25, 0.25, 6.75, 0.75], "texture": "#0"},
+				"east": {"uv": [7.25, 0.25, 7.75, 0.75], "texture": "#0"},
+				"south": {"uv": [8.25, 0.25, 8.75, 0.75], "texture": "#0"},
+				"west": {"uv": [9.25, 0.25, 9.75, 0.75], "texture": "#0"},
+				"up": {"uv": [10.25, 0.25, 10.75, 0.75], "texture": "#0"},
+				"down": {"uv": [11.25, 0.25, 11.75, 0.75], "texture": "#0"}
+			}
+		}
+	]
+}

@@ -1,6 +1,7 @@
 package com.nicholas.chemicalsynthesismod;
 
 import com.nicholas.chemicalsynthesismod.chemicals.calcium_carbonate.CalciumCarbonatePowderItem;
+import com.nicholas.chemicalsynthesismod.distilling.SmallStillBlockItem;
 import com.nicholas.chemicalsynthesismod.grinding.MortarAndPestleBlockItem;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -18,6 +19,7 @@ public class ModItems {
 
     // --- Block Items
     public static final DeferredItem<MortarAndPestleBlockItem> MORTAR_AND_PESTLE = ITEMS.registerItem("mortar_and_pestle", MortarAndPestleBlockItem::new);
+    public static final DeferredItem<SmallStillBlockItem> SMALL_STILL_BLOCK_ITEM = ITEMS.registerItem("small_still", SmallStillBlockItem::new);
 
 
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ChemicalSynthesisMod.MOD_ID);
@@ -27,6 +29,7 @@ public class ModItems {
             .displayItems((params, output) -> {
                 output.accept(CALCIUM_CARBONATE_POWDER.get());
                 output.accept(MORTAR_AND_PESTLE.get());
+                output.accept(SMALL_STILL_BLOCK_ITEM.get());
             })
             .build());
 }
