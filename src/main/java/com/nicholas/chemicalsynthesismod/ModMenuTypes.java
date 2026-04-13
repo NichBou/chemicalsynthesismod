@@ -1,7 +1,6 @@
 package com.nicholas.chemicalsynthesismod;
 
 import com.nicholas.chemicalsynthesismod.distilling.DistillationMenu;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.inventory.MenuType;
