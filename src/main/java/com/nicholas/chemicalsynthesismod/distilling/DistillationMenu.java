@@ -9,7 +9,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.*;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.RecipePropertySet;
 import net.minecraft.world.level.Level;
 
 public class DistillationMenu extends AbstractContainerMenu {
@@ -27,7 +26,6 @@ public class DistillationMenu extends AbstractContainerMenu {
     private final Container container;
     private final ContainerData data;
     private final Level level;
-    private final RecipePropertySet acceptedInputs;
 
     public DistillationMenu(int containerId, Inventory playerInventory) {
         this(containerId, playerInventory, new SimpleContainer(3), new SimpleContainerData(4));
@@ -40,7 +38,6 @@ public class DistillationMenu extends AbstractContainerMenu {
         this.container = container;
         this.data = data;
         this.level = playerInventory.player.level();
-        this.acceptedInputs = this.level.recipeAccess().propertySet(RecipePropertySet.FURNACE_INPUT);
 
         this.addSlot(new Slot(container, INGREDIENT_SLOT, 56, 17 + SLOT_OFFSET_Y));
         this.addSlot(new Slot(container, FUEL_SLOT, 56, 53 + SLOT_OFFSET_Y) {
@@ -117,7 +114,7 @@ public class DistillationMenu extends AbstractContainerMenu {
     }
 
     protected boolean canSmelt(ItemStack stack) {
-        return this.acceptedInputs.test(stack);
+        return true;
     }
 
     protected boolean isFuel(ItemStack stack) {

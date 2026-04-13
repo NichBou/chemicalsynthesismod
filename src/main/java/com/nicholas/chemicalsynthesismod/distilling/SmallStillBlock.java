@@ -3,7 +3,7 @@ package com.nicholas.chemicalsynthesismod.distilling;
 import com.mojang.serialization.MapCodec;
 import com.nicholas.chemicalsynthesismod.ModBlocks;
 import net.minecraft.core.BlockPos;
-import net.minecraft.stats.Stats;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -11,7 +11,6 @@ import net.minecraft.world.level.block.AbstractFurnaceBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
 import net.minecraft.world.level.block.entity.BlockEntityType;
-import net.minecraft.world.level.block.entity.FurnaceBlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
@@ -43,6 +42,9 @@ public class SmallStillBlock extends AbstractFurnaceBlock {
 
     @Override
     public <T extends BlockEntity> @Nullable BlockEntityTicker<T> getTicker(@NonNull Level level, @NonNull BlockState blockState, @NonNull BlockEntityType<T> blockEntityType) {
-        return createFurnaceTicker(level, blockEntityType, ModBlocks.SMALL_STILL_BLOCK_ENTITY.get());
+        return level instanceof ServerLevel serverLevel
+                ? createTickerHelper(blockEntityType, ModBlocks.SMALL_STILL_BLOCK_ENTITY.get(),
+                    (lvl, pos, state, entity) -> SmallStillBlockEntity.serverTick(serverLevel, pos, state, entity))
+                : null;
     }
 }
