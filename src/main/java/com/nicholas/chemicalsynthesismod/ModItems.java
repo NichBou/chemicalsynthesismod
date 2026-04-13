@@ -30,6 +30,7 @@ public class ModItems {
                 output.accept(CALCIUM_CARBONATE_POWDER.get());
                 output.accept(MORTAR_AND_PESTLE.get());
                 output.accept(SMALL_STILL_BLOCK_ITEM.get());
+                output.accept(ModFluids.DISTILLED_WATER_BUCKET.get());
             })
             .build());
 }
