@@ -1,0 +1,8 @@
+{
+  "type": "chemicalsynthesismod:distilling",
+  "ingredient": "minecraft:water_bucket",
+  "result": {
+    "id": "chemicalsynthesismod:calcium_carbonate_powder",
+    "count": 1
+  }
+}

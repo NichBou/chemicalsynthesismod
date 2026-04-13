@@ -25,7 +25,7 @@ public record GrindingRecipe(Ingredient inputItem, ItemStack output) implements 
 
     @Override
     public @NonNull RecipeType<? extends Recipe<GrindingRecipeInput>> getType() {
-        return ModRecipes.GRINDING_RECIPE_TYPE.get();
+        return ModRecipes.GRINDING_RECIPE.get();
     }
 
     @Override

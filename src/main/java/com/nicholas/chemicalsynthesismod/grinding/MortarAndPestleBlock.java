@@ -8,7 +8,6 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -49,7 +48,7 @@ public class MortarAndPestleBlock extends Block {
 
         GrindingRecipeInput recipeInput = new GrindingRecipeInput(itemStack);
         Optional<RecipeHolder<GrindingRecipe>> recipe = serverLevel.recipeAccess()
-                .getRecipeFor(ModRecipes.GRINDING_RECIPE_TYPE.get(), recipeInput, level);
+                .getRecipeFor(ModRecipes.GRINDING_RECIPE.get(), recipeInput, level);
 
         if (recipe.isEmpty()) {
             return InteractionResult.PASS;
