@@ -3,6 +3,7 @@ package com.nicholas.chemicalsynthesismod.distilling;
 import com.nicholas.chemicalsynthesismod.ChemicalSynthesisMod;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import org.jspecify.annotations.NonNull;
 import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -20,6 +21,12 @@ public class DistillationScreen extends AbstractContainerScreen<DistillationMenu
         super(menu, playerInventory, title);
         this.imageHeight = 166 + SLOT_OFFSET_Y;
         this.inventoryLabelY = this.imageHeight - 94;
+    }
+
+    @Override
+    public void render(@NonNull GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick) {
+        super.render(guiGraphics, mouseX, mouseY, partialTick);
+        this.renderTooltip(guiGraphics, mouseX, mouseY);
     }
 
     @Override
